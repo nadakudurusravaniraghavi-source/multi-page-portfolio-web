@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects - Sravani</title>
+  <meta name="description" content="Three projects by Sravani: a cafe landing page, a task board that remembers tasks, and a book finder using the Open Library API.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+
+  <header class="site-head">
+    <a class="site-name" href="index.html">Sravani</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <h1>Projects</h1>
+    <p class="lead">Three things I built while learning. Each one has a live version and its code on GitHub.</p>
+
+    <div class="project-list">
+      <!-- The first project, written for you as the model. Each project is an article with an id, a
+           screenshot, a heading, what it is, what you learned, and two links. The hidden words in each link
+           (class="visually-hidden") make every link say which project it is for when a screen reader lists
+           the links of the page: "Live site of Kettle Lane", not "Live site" three times. -->
+      <article class="project" id="kettle-lane">
+        <img src="images/kettle-lane.webp" width="1200" height="750" loading="lazy"
+             alt="The Kettle Lane home page: a big headline about chai and coffee, two buttons, and a drawing of a green kettle and two cups">
+        <div class="project-text">
+          <h2>Kettle Lane</h2>
+          <p>A landing page for a made-up cafe: a menu that folds away on phones, three cup plans in a row,
+            and a sign that says whether the cafe is open right now.</p>
+          <p><strong>What I learned:</strong> mobile-first CSS, Grid and flexbox, and clamp() for headings
+            that grow with the screen.</p>
+          <ul class="project-links">
+            <li><a href="https://YOUR-NAME.github.io/kettle-lane/">Live site<span class="visually-hidden"> of Kettle Lane</span></a></li>
+            <li><a href="https://github.com/YOUR-NAME/kettle-lane">Code<span class="visually-hidden"> of Kettle Lane</span> on GitHub</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project" id="day-board">
+        <img src="images/day-board.webp" width="1200" height="750" loading="lazy"
+             alt="The Day Board app: a white card with a New task box and Add button, filter buttons for All, Active and Done, and a list of six tasks, two of them ticked off">
+        <div class="project-text">
+          <h2>Day Board</h2>
+          <p>A task board written in JavaScript: add, edit, tick off and delete tasks, filter them by All, Active or Done, and keep them in the browser with localStorage.</p>
+          <p><strong>What I learned:</strong> the DOM and events, saving data with localStorage, and keeping the list on screen in step with the data.</p>
+          <ul class="project-links">
+            <li><a href="https://YOUR-NAME.github.io/day-board/">Live site<span class="visually-hidden"> of Day Board</span></a></li>
+            <li><a href="https://github.com/YOUR-NAME/day-board">Code<span class="visually-hidden"> of Day Board</span> on GitHub</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project" id="page-turner">
+        <img src="images/page-turner.webp" width="1200" height="750" loading="lazy"
+             alt="The Page Turner book finder: a search box with the word monsoon, sort and year controls, and a grid of book cards with colourful covers, titles, authors and years">
+        <div class="project-text">
+          <h2>Page Turner</h2>
+          <p>A book finder that searches the free Open Library catalogue with fetch and shows each book as a card with its cover, title, authors and first year. It sorts, filters by year, and explains clearly when a search fails.</p>
+          <p><strong>What I learned:</strong> async and await, a loading state and error messages, and cancelling an old search with AbortController.</p>
+          <ul class="project-links">
+            <li><a href="https://YOUR-NAME.github.io/page-turner/">Live site<span class="visually-hidden"> of Page Turner</span></a></li>
+            <li><a href="https://github.com/YOUR-NAME/page-turner">Code<span class="visually-hidden"> of Page Turner</span> on GitHub</a></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <p>Sravani, Kochi. Email: <a href="mailto:sravani@example.com">sravani@example.com</a></p>
+  </footer>
+</body>
+</html>
